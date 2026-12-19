@@ -4,7 +4,6 @@ BankPulse is an interactive machine-learning dashboard built with **Streamlit**.
 
 The app includes model configuration controls, customer-level predictions, performance metrics, visual analytics, and a dataset explorer.
 
-🔗 **Live Demo:** [Open BankPulse Dashboard](YOUR_STREAMLIT_APP_URL)
 
 ## Features
 
@@ -167,6 +166,8 @@ Before deployment, make sure that:
 ## Author
 
 **Harpreet**
+
+🔗 **Live Demo:** [Open BankPulse Dashboard]()
 
 ## Disclaimer
 
