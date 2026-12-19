@@ -165,9 +165,9 @@ Before deployment, make sure that:
 
 ## Author
 
-**Harpreet**
+**Harpreet Singh**
 
-🔗 **Live Demo:** [Open BankPulse Dashboard]()
+🔗 **Live Demo:** [Open BankPulse Dashboard](https://bankpulse-adaboost-subscription-prediction-dashboard-c6dtrdusz.streamlit.app/)
 
 ## Disclaimer
 
